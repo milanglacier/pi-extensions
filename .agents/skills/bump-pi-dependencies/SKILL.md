@@ -54,6 +54,11 @@ asked.
 - Use its package manager to update the relevant dependencies and lockfile,
   applying the policy above. Verify the target was actually reached: a successful
   update command can still leave an older, range-constrained resolution.
+- Some subprojects, such as `pi-multi-agent-skill`, run the `pi` command instead
+  of importing Pi, and declare Pi only as a development dependency for their e2e
+  tests. Bump that dependency like any other. Their e2e tests (`make e2e`) are
+  their compatibility check, because they run the scripts against the installed
+  `pi` and fail when its flags, RPC protocol or session files change.
 - Make necessary API migrations and add focused regression tests for changed
   behavior. If retaining an older minimum after changing API usage, verify that
   the changed path still works there without leaving the final installation
@@ -61,8 +66,8 @@ asked.
 
 ## Strict real-type validation is required
 
-Every upgraded subproject must pass a trustworthy typecheck, even if its previous
-setup was incomplete.
+Every upgraded subproject that ships TypeScript must pass a trustworthy
+typecheck, even if its previous setup was incomplete.
 
 - Use project-local TypeScript with `strict: true`, without overrides weakening
   strictness. Check all shipped entry points and production source files, not
@@ -86,9 +91,9 @@ setup was incomplete.
 
 ## Completion criteria
 
-- Run strict typechecking and the project's tests and applicable lint/build checks
-  against a reproducible installation of the final lockfile. Exercise changed
-  runtime contracts where feasible; disclose untested interactive behavior.
+- Run strict typechecking, the project's tests and e2e tests, and applicable
+  lint/build checks against a reproducible installation of the final lockfile.
+  Exercise changed runtime contracts where feasible; disclose untested interactive behavior.
 - Review manifests, lockfiles, code changes, and installed versions together.
   Confirm intended targets, valid dependency relationships, and no unrelated churn.
 - Do not claim the bulk upgrade is complete if any project was silently skipped
