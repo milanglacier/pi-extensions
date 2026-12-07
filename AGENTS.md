@@ -25,6 +25,7 @@ submodule, you MUST read its local AGENTS.md if it has one.
 - pi-subagents | github.com/milanglacier/pi-subagents | yes
 - pi-tau-web-server | github.com/milanglacier/pi-tau-web-server | yes (not an extension)
 - pi-multi-agent-skill | github.com/milanglacier/pi-multi-agent-skill | yes (a skill)
+- pi-antigravity-bridge | github.com/milanglacier/pi-antigravity-bridge | yes
 
 ## Commit messages
 

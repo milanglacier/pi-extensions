@@ -31,3 +31,6 @@
 [submodule "pi-request-user-input"]
 	path = pi-request-user-input
 	url = https://github.com/milanglacier/pi-request-user-input.git
+[submodule "pi-antigravity-bridge"]
+	path = pi-antigravity-bridge
+	url = https://github.com/milanglacier/pi-antigravity-bridge.git
