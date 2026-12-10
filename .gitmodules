@@ -22,9 +22,6 @@
 [submodule "pi-tau-web-server"]
 	path = pi-tau-web-server
 	url = https://github.com/milanglacier/pi-tau-web-server.git
-[submodule "pi-subagents"]
-	path = pi-subagents
-	url = https://github.com/milanglacier/pi-subagents.git
 [submodule "pi-multi-agent-skill"]
 	path = pi-multi-agent-skill
 	url = https://github.com/milanglacier/pi-multi-agent-skill.git

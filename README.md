@@ -24,10 +24,10 @@ and run `pi-tau-web-server` — so it is not loaded as a pi extension.
 
 ### [pi-multi-agent-skill](https://github.com/milanglacier/pi-multi-agent-skill)
 
-A minimal, lightweight alternative to [pi-subagents](#pi-subagents): a skill
-plus a CLI, with no extension and no new tools. Run agents in parallel or in
-the background, then wait for, steer, stop, or resume them. Each agent gets the
-same extensions, MCP servers, skills, and settings as your interactive pi.
+A skill and CLI for running pi agents in parallel or in the background, with
+no extension to install. You can wait for, steer, stop, or resume agents. Each
+agent gets the same extensions, MCP servers, skills, and settings as your
+interactive pi.
 
 Because it is only a skill and a CLI, any harness or coding agent that has a
 shell can use it to orchestrate pi, not only pi itself. The agent reads about
@@ -90,20 +90,6 @@ Patches outgoing Google/Gemini provider requests so all Gemini safety
 categories use `BLOCK_NONE`, correctly merging the settings into the request's
 `config` object (OpenRouter Gemini models are excluded). There is no toggle —
 if the extension is loaded, the patch applies to matching requests.
-
-### [pi-subagents](https://github.com/milanglacier/pi-subagents)
-
-
-**NOTE**: I am currently experimenting with the `pi-multi-agent-skill`—a
-lightweight, pure skill-and-CLI combination that exposes no tools—as a
-potential replacement for this extension.
-
-A fork of [tintinweb/pi-subagents](https://github.com/tintinweb/pi-subagents)
-maintained here: Claude Code-style autonomous sub-agents for pi. Spawn
-specialized agents in isolated sessions, each with its own tools, system
-prompt, model, and thinking level; run them in the background, steer them
-mid-run, resume finished sessions, define custom agent types, and orchestrate
-many at once with deterministic JavaScript workflows.
 
 ## Obsolete extensions
 
